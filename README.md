@@ -11,10 +11,10 @@ Gosto de construir sistemas de ponta a ponta: da tela do app ao servidor, passan
 
 ## 🏢 Projeto em destaque: Condeli
 
-**Plataforma de administração de condomínios** que desenvolvi sozinho, com app para Android e iPhone, versão web para síndicos e uma API própria.
+**Plataforma de administração de condomínios** criada com dois amigos. Eles tiveram a ideia e eu fiquei responsável por **toda a parte técnica**: app para Android e iPhone, versão web para síndicos e uma API própria.
 🔗 [condeli.com.br](https://condeli.com.br) · *código privado — posso mostrar em entrevista*
 
-| Parte | O que eu fiz |
+| Parte | O que eu desenvolvi |
 |---|---|
 | 📱 **App** | Android, iOS e web com **Kotlin Multiplatform + Compose Multiplatform** (um código só). Comunicação com a API via **Ktor** (REST/JSON). |
 | ⚙️ **API** | **Python + FastAPI**, **SQLAlchemy** e **PostgreSQL**, cerca de 165 rotas, autenticação **JWT** e permissões por perfil (síndico, morador, portaria, comerciante). |
